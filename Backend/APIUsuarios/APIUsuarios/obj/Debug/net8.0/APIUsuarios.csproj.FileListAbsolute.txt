@@ -1,0 +1,172 @@
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.AssemblyReference.cache
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfoInputs.cache
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfo.cs
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.CoreCompileInputs.cache
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cs
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cache
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.Development.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.staticwebassets.endpoints.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.exe
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.deps.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.runtimeconfig.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.pdb
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Google.Protobuf.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\MySql.Data.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Json.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\ZstdSharp.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\scopedcss\bundle\APIUsuarios.styles.css
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.development.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets\msbuild.APIUsuarios.Microsoft.AspNetCore.StaticWebAssets.props
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets\msbuild.APIUsuarios.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets\msbuild.build.APIUsuarios.props
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.APIUsuarios.props
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.APIUsuarios.props
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.pack.json
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuar.FD06E6E2.Up2Date
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\refint\APIUsuarios.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.pdb
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.genruntimeconfig.cache
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\ref\APIUsuarios.dll
+E:\PROJETOS\PW2\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.sourcelink.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.staticwebassets.endpoints.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.exe
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.deps.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.runtimeconfig.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.pdb
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Google.Protobuf.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\MySql.Data.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.AssemblyReference.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfoInputs.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfo.cs
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.CoreCompileInputs.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.sourcelink.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\scopedcss\bundle\APIUsuarios.styles.css
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuar.FD06E6E2.Up2Date
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\refint\APIUsuarios.dll
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.pdb
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.genruntimeconfig.cache
+C:\Users\Louri\Downloads\APIUsuarios\APIUsuarios\obj\Debug\net8.0\ref\APIUsuarios.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.Development.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\appsettings.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.staticwebassets.endpoints.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.exe
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.deps.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.runtimeconfig.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\APIUsuarios.pdb
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Google.Protobuf.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\MySql.Data.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Text.Json.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\ZstdSharp.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.AssemblyReference.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfoInputs.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.AssemblyInfo.cs
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.csproj.CoreCompileInputs.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cs
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.MvcApplicationPartsAssemblyInfo.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.sourcelink.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\scopedcss\bundle\APIUsuarios.styles.css
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.development.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuar.FD06E6E2.Up2Date
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\refint\APIUsuarios.dll
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.pdb
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\APIUsuarios.genruntimeconfig.cache
+C:\repos\ETEC\Tutoriais\repo\apostilas\PW II\Tutoriais\CRUD CSharp\Projeto\APIUsuarios\APIUsuarios\obj\Debug\net8.0\ref\APIUsuarios.dll
